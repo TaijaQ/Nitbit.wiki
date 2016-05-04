@@ -7,27 +7,33 @@ The first step is to create proof-of-concept scripts for most important features
 ## Prototype TODO
 
 - [ ] Basic greetings
+    + [ ] Responses
+    + [ ] Reactions
 - [ ] Responsive AI
     + [x] Annoyance state
     + [ ] Alternative tone of voice
 - [ ] Vocabularity
     + [ ] Creative cursing
-    + [ ] Learning new words by command
+    + [x] Learning new words by command
     + [ ] Learning automatically
-- [ ] Points system
-    + [ ] Actions
+- [ ] Gamification
+    + [ ] Points system
     + [ ] Positivity score
 - [ ] Slack API calls
     + [x] List files
-    + [ ] Upload files
+    + [ ] Upload/create files
     + [ ] Set channel topic
     + [ ] Channel/im history
     + [ ] Channel and user info
     + [ ] Reactions
     + [ ] Search messages and files
-- [ ] Information handling
-    + [ ] Code
-    + [ ] Concepts
+- [ ] Information management
+    + [ ] Projects and tasks
     + [ ] Categorization
+    + [ ] Logging
+- [ ] Integrations
+    + [ ] Trello
+    + [ ] Sublime
+    + [ ] IFTTT
 - [ ] TTS audio output
 - [ ] LCD screen output
