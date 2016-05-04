@@ -1,7 +1,5 @@
 # Scripts
 
-My scripts
-
 
 <!-- MarkdownTOC -->
 
@@ -21,7 +19,7 @@ My scripts
 ## Commands
 
 ### ~ List files
-*listfiles.coffee*
+*. / Scripts / listfiles.coffee*
 
 Counts all files and snippets uploaded to Slack and lists them in a neat form, with titles, filenames and character and line counts. Also adds up the total line count.
 
@@ -33,7 +31,7 @@ Using similar API calls, a lot of other information can be queried and utilized;
 ## Responses
 
 ### ~ Annoyance
-*annoyance.coffee*
+*. / Scripts / annoyance.coffee*
 
 When annoyed, Nitbit will stop responding to most things, or react differently. Right now, Nitbit is annoyed by the repetition of old memes, but it could be many things.
 
@@ -50,7 +48,7 @@ Querying annoyance state, which also annoys Nitbit eventually if repeated:
 
 
 ### ~ Names
-*mynameis.coffee*
+*. / Scripts / mynameis.coffee*
 
 Responds to names it knows or doesn't know. Memorizes its' masters' name.
 
@@ -60,7 +58,7 @@ Responds to names it knows or doesn't know. Memorizes its' masters' name.
 ## Learning
 
 ### ~ Cursing
-*cursing.coffee*
+*. / Scripts / cursing.coffee*
 
 Nitbit can memorize and track insults you hurl at it. Currently it doesn't curse back very creatively, but that's the next step. The same basic function can be used for general vocabularity, but this was an easy way to test that.
 
